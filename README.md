@@ -8,7 +8,7 @@
 
 - 🔭 I’m currently working on [Website Himpunan Mahasiswa](https://himasisfoupnvy.com/)
 
-- 👨‍💻 All of my projects are available at [amrisabilly.my.id]([amrisabilly.my.id](https://www.amrisabilly.my.id/))
+- 👨‍💻 All of my projects are available at (https://www.amrisabilly.my.id/)
 
 - 📫 How to reach me **sabillyamri1@gmail.com**
 
